@@ -28,6 +28,9 @@ export interface DailyRecord {
   note: string;
   // Emergency contact pressed
   emergencyPressed: boolean;
+  // Help request (craving intervention)
+  helpRequested?: boolean;
+  helpStepsCompleted?: number;
 }
 
 export interface Patient {
